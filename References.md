@@ -1,3 +1,5 @@
+_These are things I have looked at, to help me understand some of the geometry concept, or as examples on how to achieve certain patterns with rust!_
+
 **kdtree**
 https://docs.rs/crate/kdtree/0.6.0/source/src/heap_element.rs
 https://github.com/svenstaro/bvh
